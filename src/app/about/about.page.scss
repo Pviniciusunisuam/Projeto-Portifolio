@@ -1,0 +1,36 @@
+:root {
+  --ion-color-primary: #1e3a8a;   /* Azul escuro */
+  --ion-color-secondary: #10b981; /* Verde suave */
+}
+
+ion-toolbar {
+  --color: #fff;
+}
+
+ion-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #f9fafb;
+}
+
+ion-card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+ion-card-subtitle {
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+ion-card-content {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+ion-button {
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  --border-radius: 20px;
+}
